@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // Com Array Multidimensional
+        var listaCoisas = Array()
+        listaCoisas['frutas'] = Array()
+        listaCoisas['frutas'][0]='Morango'
+        listaCoisas['frutas'][1]='Banana'
+        listaCoisas['frutas'][2]='Uva'
+        console.log(listaCoisas)
+        listaCoisas['frutas'].push('Melão')
+        listaCoisas['pessoas'] = Array("Caio", "Allana")
+        listaCoisas['pessoas'].unshift('Lia')
+
+        var pesquisa = listaCoisas['frutas'].indexOf('Uva')
+        console.log(pesquisa)
+
+        if (pesquisa === -1){
+            console.log("Item não existe")
+        }else{
+            console.log("Item na posição: "+ pesquisa)
+        }
+
+    </script>
+</head>
+<body>
+    <h1>Arrays</h1>
+
+</body>
+</html>
