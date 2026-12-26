@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var video = Array()
+        video[1] = Array()
+        video[1]['nome'] = 'TWD'
+        video[1]['categoria'] = 'Série'
+
+        function getVideo(video){
+            try{
+                //lógica
+                //http
+                console.log(video[0]['nome'])
+            }catch(erro){
+                console.log(erro)
+                console.log('opa, erro aconteceu')
+                // throw new Error("Estamos trabalhando...") -> força a interrupção
+            }
+            finally{
+                console.log('dentro do finnaly')
+            }
+            console.log('fim da aplicação')
+
+        }
+
+        console.log(getVideo())
+    </script>
+</head>
+<body>
+    <h1>Tratamento Erros</h1>
+
+</body>
+</html>
