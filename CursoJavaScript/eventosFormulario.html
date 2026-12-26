@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        /*eventos formulário
+            onfocus
+            onblur
+            onchange
+        */
+        function acao(){
+            alert('tecla liberada')
+        }
+        function acao1(){
+            alert('tecla pressionada') 
+        }
+        function acao2(){
+            alert('tecla segurada') //apenas se a tecla representar um caractere
+        }
+    </script>
+</head>
+<body>
+    <h1>Eventos</h1>
+    <input type= "text" onfocus="console.log('recebeu o foco')"  onblur="console.log('perdeu o foco')">
+    <input type= "text" onblur="console.log('perdeu o foco')">
+    <select name="" id="" onchange="console.log('Estado modificado')">
+        <option >--Selecione--</option>
+        <option value="1">--1--</option>
+        <option value="2">--2--</option>
+    </select>
+
+</body>
+</html>

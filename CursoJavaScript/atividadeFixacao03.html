@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var num1 = prompt('Digite um número: ')
+        num1 = parseFloat(num1)
+
+        var operacao = prompt('Escolha umas das operações: 1- Soma ou 2-Subtração')
+        operacao = operacao.toLowerCase()
+        
+        var num2 = prompt('Digite outro número: ')
+        num2 = parseFloat(num2)
+
+        
+        function realizarOperacao(num1,operacao,num2){
+
+            if (operacao == 'soma' || operacao == 1){
+                resultado = num1 + num2
+            }else if(operacao == 'subtracao' || operacao == 2 || operacao == 'subtraçao' || operacao == 'subtracão' || operacao == 'subtração'){
+                resultado = num1 - num2
+            }else{
+                alert("Operação inválida!")
+            }
+            return resultado
+        }
+        resultadoOperacao = realizarOperacao(num1,operacao,num2)
+        document.write("O resultado da " + operacao + " entre " + num1 + ' e ' + num2 + ' é = ' + resultadoOperacao )
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

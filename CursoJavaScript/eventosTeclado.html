@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        /*eventos teclado
+            onkeydown
+            onkeypress
+            onkeyup
+        */
+        function acao(){
+            alert('tecla liberada')
+        }
+        function acao1(){
+            alert('tecla pressionada') 
+        }
+        function acao2(){
+            alert('tecla segurada') //apenas se a tecla representar um caractere
+        }
+    </script>
+</head>
+<body>
+    <h1>Eventos</h1>
+    <input style="background-color: gray; width: 150px; height: 150px;" onkeydown="acao1()">
+
+    <input style="background-color: red; width: 150px; height: 150px;" onkeypress="acao2()"> 
+
+    <input style="background-color: blue ; width: 150px; height: 150px;" onkeyup="acao()">
+
+    <input style="background-color: lightblue     ; width: 150px; height: 150px;"  onkeydown="acao1()"; onkeypress="acao2()">
+
+</body>
+</html>

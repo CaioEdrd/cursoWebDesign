@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //3 Escopos: global, função e o bloco
+
+        //global
+        var serie = 'Dexter'
+
+        //bloco
+        if (true){
+            var serie2='HP'
+            console.log(serie)
+        }
+        console.log(serie2)
+        function x (){
+            var serie3 = "TWD"
+            console.log(serie)
+            console.log(serie2)
+        }
+
+        x()
+        console.log(serie3)
+
+    </script>
+</head>
+<body>
+    <h1>Escopo de variáveis</h1>
+
+</body>
+</html>

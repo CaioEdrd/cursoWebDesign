@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        /*eventos mouse
+            onclick
+            ondblcick
+            onmouseup
+            onmouseover
+            onmouseout
+        */
+        function acao(){
+            alert('evento disparado')
+        }
+        function acao1(){
+            alert('mouse clicado')
+        }
+        function acao2(){
+            alert('mouse saiu da área')
+        }
+    </script>
+</head>
+<body>
+    <h1>Eventos</h1>
+    <div style="background-color: gray; width: 150px; height: 150px;" onclick="acao1()">
+
+    </div>
+
+    <div style="background-color: red; width: 150px; height: 150px;" ondblclick="acao()">
+
+    </div>
+    <div style="background-color: blue ; width: 150px; height: 150px;" onmouseup="acao()">
+
+    </div>
+    <div style="background-color: green ; width: 150px; height: 150px;" onmouseover="acao()">
+
+    </div>
+    <div style="background-color: purple     ; width: 150px; height: 150px;" onmouseout="acao()">
+
+    </div>
+    <div style="background-color: lightblue     ; width: 150px; height: 150px;"  onclick="acao1()"; onmouseout="acao2()">
+
+    </div>
+</body>
+</html>

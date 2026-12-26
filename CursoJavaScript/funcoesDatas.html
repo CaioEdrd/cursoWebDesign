@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções</title>
+    <script>
+        var data = new Date()
+
+        // var diaAtual = data.getDate()
+        // var mesAtual = data.getMonth()
+        // var anoAtual = data.getFullYear()
+        // document.write(diaAtual + '/' + mesAtual + '/' + anoAtual + '<br/>')
+
+        /*
+        //adicionar e remover dias
+
+        document.write(data.toString() + '<br/>')
+        data.setDate(data.getDate()+5)
+        document.write("<br/> <hr/>")
+        document.write(data.toString() + '<br/>')
+        document.write("<br/> <hr/>")
+
+
+        //adicionar e remover meses
+
+
+        data.setDate(data.getMonth()+2)
+        document.write("<br/> <hr/>")
+        document.write(data.toString() + '<br/>')
+        document.write("<br/> <hr/>")
+        */
+
+        var data1 = new Date(2026,6,23)
+        var data2 = new Date(2003,6,23)
+
+        document.write(data1.toString())
+        document.write("<br/> <hr/>")
+        document.write(data2.toString())
+        document.write("<br/> <hr/>")
+
+        //diferença de milissegundos entre a data e 1 de janeiro de 1970
+        document.write(data1.getTime())
+        document.write("<br/> <hr/>")
+        document.write(data2.getTime())
+        document.write("<br/> <hr/>")
+
+        //diferença de milissegundos de uma data para outra
+        document.write(Math.abs(data1.getTime()-data2.getTime()))
+        milissegundosEntreDatas=Math.abs(data1.getTime()-data2.getTime())
+        document.write("<br/> <hr/>")
+
+        //1 dia 24 horas
+        //1 hora 60 minutos
+        //1 minuto 60 segundos
+        //1 segundo = 1000 milissegundos
+        document.write("1 dia tem "+ 1*24*60*60*1000 + ' milissegundos')
+        milissegundosUmDia=1*24*60*60*1000
+        document.write("<br/> <hr/>")
+
+        //diferença de dias de uma data para outra
+        document.write(Math.ceil(milissegundosEntreDatas/milissegundosUmDia))
+
+
+        
+
+    </script>
+</head>
+<body>
+    <h1>Função</h1>
+
+</body>
+</html>

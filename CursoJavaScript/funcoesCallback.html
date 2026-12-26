@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function exibirArtigo(id, callbackSucesso, callbackErro){
+            //lógica: recuperar id via requisição http
+            if (false){
+                callbackSucesso('funções de callback em JS', 'funções callback')
+            }else{
+                callbackErro('erro ao recuprar dados')
+            }
+        }
+        var callbackSucesso = function(titulo, descricao){
+            document.write("Título " + titulo)
+            document.write("</hr>")
+            document.write(" Descrição " + descricao)
+
+        }
+        var callbackErro = function(erro){
+            document.write("Erro " + erro)
+
+        }
+        exibirArtigo(1, callbackSucesso, callbackErro)
+
+    </script>
+</head>
+<body>
+    <h1>Função</h1>
+
+</body>
+</html>

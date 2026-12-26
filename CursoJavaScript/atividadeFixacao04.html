@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function emFoco(){
+            document.getElementById('nome').style.backgroundColor = '#FFFF00'
+        }
+        function semFoco(){
+            document.getElementById('nome').style.backgroundColor = '#FFF'
+            var valorCampo = document.getElementById('nome').value
+            console.log(valorCampo)
+            var contarCaracteres = valorCampo.length
+            console.log(contarCaracteres)
+            if  (contarCaracteres < 3){
+                document.getElementById('nome').style.backgroundColor = '#FF0000'
+            }else{
+                document.getElementById('nome').style.backgroundColor = '#00FF00'
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>Atividade Fixação 04</h1>
+    <input type="text" id="nome" placeholder="Digite Seu Nome Compa" onfocus="emFoco()" onblur="semFoco()">
+
+</body>
+</html>
