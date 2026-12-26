@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var listaFrutas = Array('Banana', 'Morango', 'Uva')
+        listaFrutas.push('Jabuticaba')
+
+        listaFrutas.forEach(function(valor, indice, array){
+            console.log(indice)
+            console.log(valor)
+            console.log(array)
+        })
+
+        var funcionarios = ['Caio', 'Allana', 'Lia']
+        funcionarios.push('Lia Allana')
+        var f = function(valor, indice){
+            console.log(indice)
+            console.log(valor)
+        }
+        funcionarios.forEach(f)
+
+    </script>
+</head>
+<body>
+    <h1>Arrays Repeticao</h1>
+
+</body>
+</html>
