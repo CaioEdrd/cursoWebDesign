@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var a = 10;
+        var b = 20;
+        var c = null;
+
+        document.write('<p>Váriaveis pré-inversão: ')
+        document.write('<p>Variável A: ' + a + '</p>')
+        document.write('<p>Variável B: ' + b + '</p>')
+        document.write('<p>Variável C: ' + c + '</p>')
+
+        //lógica de inversão
+        c = a
+        a = b
+        b = c
+        c=null
+        
+        //pós inversão
+        document.write('<p>Váriaveis pós-inversão: ')
+        document.write('<p>Variável A: ' + a + '</p>')
+        document.write('<p>Variável B: ' + b + '</p>')
+        document.write('<p>Variável C: ' + c + '</p>')
+
+    </script>
+</head>
+<body>
+    <h1>Desafio 1 (A-B-C)</h1>
+
+</body>
+</html>

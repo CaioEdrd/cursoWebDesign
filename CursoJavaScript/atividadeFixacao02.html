@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var nome = prompt("Digite seu nome: ")
+        var altura = prompt('Digite sua altura: (cm)')
+        altura = parseFloat(altura)
+        var peso = prompt("Digite seu peso: ")
+        peso = parseFloat(peso)
+
+        altura/=100
+
+        var imc = peso/(altura**2)
+    //if encadeado
+        document.write(nome + ' Possui Índice de Massa Corporal igual a ' + imc + ', sendo classificado como')
+
+        if (imc < 16){
+                document.write('Baixo Peso Muito Grave!')
+            }
+        else if (imc >= 16 && imc <= 16.99){
+                document.write('Baixo Peso Grave!')
+            }
+        else if (imc >= 17 && imc < 18.49){
+                document.write('Baixo Peso!')
+            }
+        else if (imc >= 18.5 && imc < 24.99){
+                document.write('Peso Normal!')
+            }
+        else if (imc >= 40) {
+                document.write('OBESO!')
+            }
+        else{
+                document.write('Calcula com outra calculadora FDP!')
+            }
+
+    </script>
+</head>
+<body>
+    <h1>Atividade de fixação 02</h1>
+
+</body>
+</html>
