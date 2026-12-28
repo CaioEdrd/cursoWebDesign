@@ -1,0 +1,13 @@
+{
+  "name": "apporcamentopessoal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/scripts.js",
+  "scripts": {
+    "start": "node src/scripts.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
